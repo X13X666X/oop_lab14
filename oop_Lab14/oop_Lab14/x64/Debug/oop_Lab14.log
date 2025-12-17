@@ -1,0 +1,3 @@
+﻿  zav2.cpp
+zav2.obj : error LNK2005: main уже определен в FileName.obj
+C:\Users\Lorn\source\repos\oop_Lab14\x64\Debug\oop_Lab14.exe : fatal error LNK1169: обнаружен многократно определенный символ - один или более
